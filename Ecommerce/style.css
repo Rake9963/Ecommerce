@@ -1,0 +1,969 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+     background: #f5f5f5;
+}
+
+.nav{
+    width: 100%;
+    height: 90px;
+    background: #dcecf1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* 
+.hero{
+    margin-top: 60px;
+} */
+
+
+.log  h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    margin-right: 800px;
+    margin-bottom:10px ;
+
+   
+  
+}
+.log a {
+    text-decoration: none;
+    color: black; 
+}
+
+.nav ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    list-style: none;
+    margin-right: 100px;
+    margin-top: 15px;
+     margin-top: 0;
+    margin-right: 20px;
+   
+}
+
+.nav ul li {
+    margin: 0 15px;
+    
+}
+.nav ul li a:hover{
+  color:rgb(38, 197, 144) ;
+    border-top-style: 5px;
+}
+
+.bag img {
+    width: 30px;
+    height: 30px;
+}
+
+.nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}  
+
+
+.a {
+    width: 100%;
+    height: 600px;
+    background-color: rgb(152, 190, 200);
+    padding-left: 100px;
+    padding-top: 190px;
+    position: relative; 
+    margin-top: 90px;
+}
+
+.a h4 {
+   display: flex;
+   align-items: center;
+  
+     margin-bottom: 20px;
+} 
+
+.a h1 {
+    margin-bottom: 20px;
+}
+.c {
+    color: rgb(36, 153, 153);
+}
+
+.a p {
+    margin-bottom: 20px;
+}
+
+.a img {
+    position: absolute;
+    right: 0px;
+    bottom: 0;
+    width: 1000px;
+    height: 600px;
+    left: 750px;
+      
+} 
+
+.a button{
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+   
+
+    background: linear-gradient(
+        135deg,
+        #53d9e5,
+        #d8ba68,
+        #feca57,
+        #84d2e4
+    );
+
+    background-size: 300% 300%;
+    transition: 0.4s ease;
+    
+}
+.a button,
+a{
+    text-decoration: none;
+}
+
+.a button:hover{
+    background-position: right center;
+    transform: scale(1.05);
+   
+}
+
+.b{
+    margin-top: 50px;
+    display: flex;
+    gap: 80px;
+}
+.Fre{
+    width: 150px;
+    height: 160px;
+    border: 2px solid   rgb(189, 185, 185);
+    margin-left: 80px; 
+    
+}
+
+.Fre img{
+  width: 100px;
+  height: 50px;
+  margin-left: 30px;
+  margin-top: 20px;
+}
+.Fre h3 {
+    margin-left: 15px;
+    margin-top: 20px;
+     margin-right: 20px;
+     background-color:lightpink;
+     width: 83%;
+    padding: 3px 3px;
+    border-radius: 3px;
+   
+}
+.on{
+    width: 150px;
+    height: 160px;
+    border: 2px solid  rgb(189, 185, 185);
+    
+
+}
+
+
+.on img{
+  width: 100px;
+  height: 50px;
+  margin-left: 30px;
+  margin-top: 20px;
+}
+.on h3 {
+    margin-left: 15px;
+    margin-top: 20px;
+     margin-right: 30px;
+     background-color:rgb(204, 241, 204);
+     width: 83%;
+    padding: 3px 3px;
+    border-radius: 3px;
+   
+}
+.sav{
+    width: 150px;
+    height: 160px;
+    border: 2px solid  rgb(189, 185, 185);
+    
+
+}
+
+
+.sav img{
+  width: 100px;
+  height: 50px;
+  margin-left: 30px;
+  margin-top: 20px;
+}
+.sav h3 {
+    margin-left: 15px;
+    margin-top: 20px;
+     margin-right: 30px;
+     background-color: rgb(192, 225, 238);
+     width: 83%;
+    padding: 3px 3px;
+    border-radius: 3px;
+   
+}
+.pro{
+    width: 150px;
+    height: 160px;
+    border: 2px solid  rgb(189, 185, 185);
+    
+
+}
+
+
+.pro img{
+  width: 100px;
+  height: 50px;
+  margin-left: 30px;
+  margin-top: 20px;
+}
+.pro h3 {
+    margin-left: 15px;
+    margin-top: 20px;
+     margin-right: 30px;
+     background-color: rgb(232, 185, 232);
+     width: 83%;
+    padding: 3px 3px;
+    border-radius: 3px;
+   
+}
+.hap{
+    width: 150px;
+    height: 160px;
+    border: 2px solid  rgb(189, 185, 185);
+    
+
+}
+
+
+.hap img{
+  width: 100px;
+  height: 50px;
+  margin-left: 30px;
+  margin-top: 20px;
+}
+.hap h3 {
+    margin-left: 15px;
+    margin-top: 20px;
+    margin-right: 30px;
+     background-color: rgb(229, 229, 193);
+     width: 83%;
+    padding: 3px 3px;
+    border-radius: 3px;
+   
+}
+.cus{
+    width: 150px;
+    height: 160px;
+    border: 2px solid  rgb(189, 185, 185);
+    
+
+}
+
+.cus img{
+  width: 100px;
+  height: 50px;
+  margin-left: 30px;
+  margin-top: 20px;
+}
+.cus h3 {
+    margin-left: 15px;
+    margin-top: 20px;
+    background-color: rgb(240, 174, 176);
+    width: 83%;
+    border-radius: 3px;
+    padding: 3px 3px;
+     margin-right: 30px;
+}
+
+.p{
+    margin-top: 100px;
+    margin-left: 620px;
+    
+}
+
+.p h1{
+  font-size:3rem;
+  font-weight: bold;
+  font-family: Arial;
+}
+
+.p p{
+    color: rgb(59, 59, 59);
+    margin-left: 50px;
+}
+
+.products-container{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-left: 120px;
+}
+
+.card{
+   
+   margin-top: 80px;
+    width: 250px;
+    height: 300px;
+    border: 2px solid rgb(188, 184, 184);
+    padding: 10px;
+    margin-left: 50px;
+   border-radius: 20px;
+   
+}
+
+.stars img{
+    width: 70px;
+    height: 60px;
+  position: absolute;
+  margin-bottom: 70px;
+  
+   
+}
+.cart img{
+
+  width: 30px;
+  height: 30px;
+  
+  padding: 7px 7px;
+  border: 2px solid rgb(173, 167, 167);
+  border-radius: 10px;
+  background-color: rgb(208, 242, 225);
+  cursor: pointer;
+  position: absolute;
+  margin-left: 190px;
+  margin-top: 45px;
+}
+.cart img:hover{
+    background-color: rgb(35, 146, 90) ;
+}
+.price {
+  
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: 50px;
+    color: rgb(44, 120, 44);
+   
+}
+.im img{
+    width: 230px;
+    height: 150px;
+}
+.brand{
+    margin-top: 10px;
+    color: rgb(86, 85, 85);
+}
+.title{
+    font-weight: bold;
+} 
+
+
+
+.products-container2{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    
+
+  
+}
+
+.card{
+   
+   margin-top: 80px;
+    width: 250px;
+    height: 300px;
+    border: 2px solid rgb(188, 184, 184);
+    padding: 10px;
+    margin-left: 50px;
+   border-radius: 20px;
+   
+}
+
+.stars img{
+    width: 70px;
+    height: 60px;
+  position: absolute;
+  margin-bottom: 70px;
+  
+   
+}
+.cart img{
+
+  width: 30px;
+  height: 30px;
+  
+  padding: 7px 7px;
+  border: 2px solid rgb(173, 167, 167);
+  border-radius: 10px;
+  background-color: rgb(208, 242, 225);
+  cursor: pointer;
+  position: absolute;
+  margin-left: 190px;
+  margin-top: 45px;
+}
+.cart img:hover{
+    background-color: rgb(35, 146, 90) ;
+}
+.price {
+  
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: 50px;
+    color: rgb(44, 120, 44);
+   
+}
+.im img{
+    width: 230px;
+    height: 150px;
+}
+.brand{
+    margin-top: 10px;
+    color: rgb(86, 85, 85);
+}
+.title{
+    font-weight: bold;
+}
+
+
+
+.products-container3{
+    display: flex;
+    flex-wrap: wrap;
+   
+}
+
+.card{
+   
+   margin-top: 80px;
+    width: 250px;
+    height: 300px;
+    border: 2px solid rgb(188, 184, 184);
+    padding: 10px;
+    margin-left: 50px;
+   border-radius: 20px;
+   
+}
+
+.stars img{
+    width: 70px;
+    height: 60px;
+  position: absolute;
+  margin-bottom: 70px;
+  
+   
+}
+.cart img{
+
+  width: 30px;
+  height: 30px;
+  
+  padding: 7px 7px;
+  border: 2px solid rgb(173, 167, 167);
+  border-radius: 10px;
+  background-color: rgb(208, 242, 225);
+  cursor: pointer;
+  position: absolute;
+  margin-left: 190px;
+  margin-top: 45px;
+}
+.cart img:hover{
+    background-color: rgb(35, 146, 90) ;
+}
+.price {
+  
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: 50px;
+    color: rgb(44, 120, 44);
+   
+}
+.im img{
+    width: 230px;
+    height: 150px;
+}
+.brand{
+    margin-top: 10px;
+    color: rgb(86, 85, 85);
+}
+.title{
+    font-weight: bold;
+}
+
+
+
+.products-container4{
+    display: flex;
+    flex-wrap: wrap;
+   
+}
+
+.card{
+   
+   margin-top: 80px;
+    width: 250px;
+    height: 300px;
+    border: 2px solid rgb(188, 184, 184);
+    padding: 10px;
+    margin-left: 50px;
+   border-radius: 20px;
+   
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.stars img{
+    width: 70px;
+    height: 60px;
+  position: absolute;
+  margin-bottom: 70px;
+
+  
+   
+}
+.cart img{
+
+  width: 30px;
+  height: 30px;
+  
+  padding: 7px 7px;
+  border: 2px solid rgb(173, 167, 167);
+  border-radius: 10px;
+  background-color: rgb(208, 242, 225);
+  cursor: pointer;
+  position: absolute;
+  margin-left: 190px;
+  margin-top: 28px;
+}
+.cart img:hover{
+    background-color: rgb(35, 146, 90) ;
+}
+.price {
+  
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: 40px;
+    color: rgb(44, 120, 44);
+   
+}
+.im img{
+    width: 230px;
+    height: 180px;
+}
+.brand{
+    margin-top: 1px;
+    color: rgb(86, 85, 85);
+}
+.title{
+  
+    font-weight: bold;
+
+}
+
+
+
+.backg{
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    
+    margin-top: 50px;
+    margin-right: 250px;
+
+}
+
+
+.backg img{
+   
+    margin-top: 50px;
+   width: 100%;
+    height: 300px;
+
+    
+  
+    
+}
+
+.backg h3{
+    position: absolute;
+    bottom:-1250px;
+    margin-left:600px;
+}
+
+.backg h1{
+    position: absolute;
+    margin-left: 150px;
+    bottom:-1300px ;
+}
+.col{
+    color:red;
+}
+.backg button a{
+    position: absolute;
+    margin-left: 600px;
+    padding: 10px 10px;
+    border-radius: 10px;
+    background-color: orangered;
+    color: black;
+    bottom:-1350px;
+}
+
+.bar h1{
+    margin-top: 50px;
+    margin-left: 600px;
+    font-weight: bold;
+    font-family: Arial;
+    font-size: 3rem;
+   
+}
+.bar p{
+    margin-left: 615px;
+    color: rgb(78, 76, 76);
+  
+}  
+
+
+
+
+
+
+
+.box{
+    display: flex;
+    margin-left: 70px;
+    gap: 30px;
+    margin-top: 90px;
+}
+
+.box1{
+    width: 550px;
+    height: 450px;
+    border: 2px solid black;
+    border: none;
+   
+
+}
+.box h5{
+    position: absolute;
+   bottom: -2710px;
+    margin-left: 30px;
+    
+   
+}
+
+.box h1{
+    position: absolute;
+    margin-left: 30px;
+    bottom: -2750px;
+}
+
+.box p{
+   position: absolute;
+    margin-left: 30px;
+     bottom: -2770px;
+}
+
+.box button a{
+   position: absolute;
+    margin-left: 30px;
+    padding: 10px 10px;
+    border:2px solid black;
+      bottom: -2820px;
+      color: white;
+}
+.box button a:hover{
+    background-color: #75ced6;
+    color: black;
+}
+.box img{
+    width: 100%;
+    height: 400px;
+}
+
+.box2{
+    width: 550px;
+    height: 450px;
+    border: 2px solid rgb(14, 13, 13);
+    border: none;
+
+}
+
+
+.boxx{
+    display: flex;
+    margin-left: 180px;
+    gap: 30px;
+    margin-top: 7px;
+   
+}
+
+.box3{
+    width: 360px;
+    height: 200px;
+    border: 2px solid black;
+     border: none;
+   
+   
+
+}
+
+
+.box4{
+    width: 360px;
+    height: 200px;
+    border: 2px solid black;
+    border: none;
+   
+
+}
+
+.box5{
+    width: 360px;
+    height: 200px;
+    border: 2px solid black;
+    border: none;
+   
+
+}
+
+.boxx img{
+     display: flex;
+    width: 100%;
+
+    height: 200px;
+    margin-left: -110px;
+  
+}
+
+.boxx h1{
+    position: absolute;
+    margin-left: 10px;
+     bottom: -3150px;
+}
+.boxx h3{
+     position: absolute;
+    margin-left: 10px;
+     bottom:-3170px;
+}
+
+.box3 h1{
+    margin-left: -50px;
+    margin-bottom: 50px;
+    
+    color: white;
+}
+.box3 h3{
+     margin-left: -50px;
+    margin-bottom: 45px;
+    
+    color:red;
+}
+
+.box4 h1{
+     margin-left: -75px;
+    margin-bottom: 70px;
+    font-size: 20px;
+    color: white;
+}
+.box4 h3{
+     margin-left: -75px;
+    margin-bottom: 65px;
+    
+    color:red;
+}
+
+.box5 h1{
+    margin-left: 90px;
+    margin-bottom: 130px;
+    color: white;
+}
+.box5 h3{
+    margin-left: 90px;
+    margin-bottom: 125px;
+    color: red;
+}
+
+
+
+
+
+.box6{
+   position: relative;
+    width: 100%;
+    height: 250px;
+  overflow: hidden;
+    margin-top: 100px;
+}
+
+.box6 img{
+    width: 100%;
+    height: 200px;
+    /* object-fit: cover; */
+}
+
+
+.newsletter-text{
+    position: absolute;
+    top: 50%;
+    left: 40px;
+    transform: translateY(-50%);
+    color: white;
+}
+
+.newsletter-text h2{
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.newsletter-text h4{
+    font-size: 20px;
+}
+
+.newsletter-text span{
+    color: #e8bc45;
+}
+
+/* Form */
+
+.form{
+    position: absolute;
+    top: 50%;
+    right: 50px;
+    transform: translateY(-50%);
+    display: flex;
+}
+
+.form input{
+    padding: 12px;
+    width: 260px;
+    border: none;
+    outline: none;
+}
+
+.form button{
+    padding: 12px 20px;
+    border: none;
+    background-color: rgb(49, 138, 135);
+    color: white;
+    cursor: pointer;
+}
+
+.form button:hover{
+    color: black;
+}
+
+
+/* Footer */
+
+.last{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 60px 80px;
+    background:rgb(246, 244, 244);
+    margin-right: 100px;
+    
+}
+
+.contact,
+.About,
+.account,
+.app{
+    width: 220px;
+}
+
+.contact h1{
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+.contact h2,
+.About h2,
+.account h2{
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+.contact p,
+.About p,
+.account p,
+.app p{
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.contact a img{
+    width: 25px;
+    height: 25px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.app a img{
+    width: 80px;
+    height: 50px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding: 5px;
+}
+
+.About a,
+.account a{
+    text-decoration: none;
+    color: black;
+}
+
+
+footer{
+    
+   width: 100%;
+   height: 70px;
+   border: 2px solid black;
+   margin-right: 200px;
+   background-color: black;
+  
+  
+  
+}
+footer p{
+    margin-left: 500px;
+    margin-top: 25px;
+    color: white;
+   
+}

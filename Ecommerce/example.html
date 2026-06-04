@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Cart Page</title>
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        
+
+
+
+        
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+     background: #f5f5f5;
+}
+
+.nav{
+    width: 100%;
+    height: 90px;
+    background: #dcecf1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* 
+.hero{
+    margin-top: 60px;
+} */
+
+
+.log  h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    margin-right: 800px;
+    margin-bottom:10px ;
+
+   
+  
+}
+.log a {
+    text-decoration: none;
+    color: black; 
+}
+
+.nav ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    list-style: none;
+    margin-right: 100px;
+    margin-top: 15px;
+     margin-top: 0;
+    margin-right: 20px;
+   
+}
+
+.nav ul li {
+    margin: 0 15px;
+    
+}
+.nav ul li a:hover{
+  color:rgb(38, 197, 144) ;
+    border-top-style: 5px;
+}
+
+.bag img {
+    width: 30px;
+    height: 30px;
+}
+
+.nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}  
+
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: #f5f5f5;
+            padding: 30px;
+        }
+
+        h1{
+            text-align: center;
+            margin-bottom: 30px;
+            margin-top: 100px;
+        }
+
+        .cart-container{
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .cart-item{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .product{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .product img{
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .product-info h2{
+            margin-bottom: 10px;
+        }
+
+        .price{
+            color: green;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .quantity{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .quantity button{
+            width: 35px;
+            height: 35px;
+            border: none;
+            background: black;
+            color: white;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .remove-btn{
+            background: red;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .cart-total{
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: right;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .cart-total h2{
+            margin-bottom: 15px;
+        }
+
+        .checkout-btn{
+            background: green;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .empty-cart{
+            text-align: center;
+            font-size: 22px;
+            margin-top: 50px;
+        }
+
+        @media(max-width:768px){
+
+            .cart-item{
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+
+            .product{
+                flex-direction: column;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+
+
+    
+<div class="nav">
+    <ul>
+        <li class="log"> <a href=""> <h1>SHOP CART</h1></a> </li>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="Shop.html">Shop</a></li>
+        <li><a href="Blog.html">Blog</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <li class="bag">
+            <a href="Cart.html"><img src="shopping-bag.png" alt="bag"></a>
+        </li>
+        
+    </ul>
+</div>
+
+
+
+
+
+    <h1>
+        <i class="fa-solid fa-cart-shopping"></i>
+        Shopping Cart
+    </h1>
+
+    <div class="cart-container" id="cart-container">
+
+    </div>
+
+    <div class="cart-total">
+        <h2 id="total">Total: ₹0</h2>
+
+        <button class="checkout-btn">
+            Proceed To Checkout
+        </button>
+    </div>
+
+<script>
+
+/* =========================
+   SAMPLE PRODUCTS
+========================= */
+
+if(!localStorage.getItem("cart")){
+
+    let sampleCart = [
+
+        {
+            name: "Men Printed Shirt",
+            price: 1200,
+            image: "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500",
+            quantity: 1,
+            size: "M"
+        },
+
+        {
+            name: "Casual T-Shirt",
+            price: 900,
+            image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500",
+            quantity: 2,
+            size: "L"
+        }
+
+    ];
+
+    localStorage.setItem("cart", JSON.stringify(sampleCart));
+}
+
+
+/* =========================
+   DISPLAY CART
+========================= */
+
+function displayCart(){
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    let container = document.getElementById("cart-container");
+
+    let totalElement = document.getElementById("total");
+
+    container.innerHTML = "";
+
+    let total = 0;
+
+    if(cart.length === 0){
+
+        container.innerHTML = `
+            <div class="empty-cart">
+                Your Cart Is Empty
+            </div>
+        `;
+
+        totalElement.innerHTML = "Total: ₹0";
+
+        return;
+    }
+
+    cart.forEach((item, index) => {
+
+        total += item.price * item.quantity;
+
+        container.innerHTML += `
+
+        <div class="cart-item">
+
+            <div class="product">
+
+                <img src="${item.image}" alt="">
+
+                <div class="product-info">
+
+                    <h2>${item.name}</h2>
+
+                    <p class="price">
+                        ₹${item.price}
+                    </p>
+
+                    <!-- SIZE -->
+
+                    <p>
+                        Size:
+                    </p>
+
+                    <select onchange="changeSize(${index}, this.value)">
+
+                        <option value="S"
+                        ${item.size === "S" ? "selected" : ""}>
+                        S
+                        </option>
+
+                        <option value="M"
+                        ${item.size === "M" ? "selected" : ""}>
+                        M
+                        </option>
+
+                        <option value="L"
+                        ${item.size === "L" ? "selected" : ""}>
+                        L
+                        </option>
+
+                        <option value="XL"
+                        ${item.size === "XL" ? "selected" : ""}>
+                        XL
+                        </option>
+
+                        <option value="XXL"
+                        ${item.size === "XXL" ? "selected" : ""}>
+                        XXL
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="quantity">
+
+                <button onclick="decreaseQuantity(${index})">
+                    -
+                </button>
+
+                <h3>${item.quantity}</h3>
+
+                <button onclick="increaseQuantity(${index})">
+                    +
+                </button>
+
+            </div>
+
+            <button class="remove-btn"
+            onclick="removeItem(${index})">
+
+                Remove
+
+            </button>
+
+        </div>
+
+        `;
+    });
+
+    totalElement.innerHTML = `Total: ₹${total}`;
+}
+
+
+/* =========================
+   CHANGE SIZE
+========================= */
+
+function changeSize(index, newSize){
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart[index].size = newSize;
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    displayCart();
+}
+
+
+/* =========================
+   INCREASE QUANTITY
+========================= */
+
+function increaseQuantity(index){
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart[index].quantity++;
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    displayCart();
+}
+
+
+/* =========================
+   DECREASE QUANTITY
+========================= */
+
+function decreaseQuantity(index){
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    if(cart[index].quantity > 1){
+
+        cart[index].quantity--;
+
+    } else {
+
+        cart.splice(index, 1);
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    displayCart();
+}
+
+
+/* =========================
+   REMOVE ITEM
+========================= */
+
+function removeItem(index){
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart.splice(index, 1);
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    displayCart();
+}
+
+
+/* =========================
+   LOAD CART
+========================= */
+
+displayCart();
+
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================
+   ADD PRODUCT TO CART
+========================= */
+
+function addToBag(name, price, image){
+
+    // Get existing cart
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    // Product object
+    let product = {
+        name: name,
+        price: price,
+        image: image,
+        quantity: 1
+    };
+
+    // Check if product already exists
+    let existingProduct = cart.find(item => item.name === name);
+
+    if(existingProduct){
+
+        existingProduct.quantity += 1;
+
+    } else {
+
+        cart.push(product);
+    }
+
+    // Save cart
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    alert("Product Added To Cart");
+
+    console.log(cart);
+}
+
+
+
+
+
+
+
+@GetMapping("/total")
+public Map<String, Double> getTotal() {
+
+    return Map.of(
+            "total",
+            service.getTotal()
+    );
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================
+   GENERATE BILL
+========================= */
+
+function generateBill(){
+
+    // GET CART FROM LOCALSTORAGE
+    let cart =
+    JSON.parse(localStorage.getItem("cart")) || [];
+
+    // CHECK EMPTY
+    if(cart.length === 0){
+
+        alert("Cart Is Empty");
+
+        return;
+    }
+
+    // TOTAL
+    let total = 0;
+
+    // BILL TEXT
+    let bill = `
+========= SHOP BILL =========
+
+`;
+
+    cart.forEach(item => {
+
+        let itemTotal =
+        item.price * item.quantity;
+
+        total += itemTotal;
+
+        bill += `
+Product : ${item.name}
+
+Price   : ₹${item.price}
+
+Size    : ${item.size}
+
+Qty     : ${item.quantity}
+
+Amount  : ₹${itemTotal}
+
+----------------------------
+
+`;
+    });
+
+    bill += `
+TOTAL AMOUNT : ₹${total}
+
+============================
+Thank You For Shopping
+============================
+`;
+
+    // SHOW BILL
+    alert(bill);
+
+    console.log(bill);
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================
+   ADD PRODUCT TO CART
+========================= */
+
+function addToBag(name, price, image){
+
+    // Get existing cart
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    // Product object
+    let product = {
+        name: name,
+        price: price,
+        image: image,
+        quantity: 1
+    };
+
+    // Check if product already exists
+    let existingProduct = cart.find(item => item.name === name);
+
+    if(existingProduct){
+
+        existingProduct.quantity += 1;
+
+    } else {
+
+        cart.push(product);
+    }
+
+    // Save cart
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    alert("Product Added To Cart");
+
+    console.log(cart);
+}
+
+
+
+
+
+
+
+
+/* =========================
+   SPRING BOOT API URL
+========================= */
+
+const API_URL = "http://localhost:8081/cart";
+
+
+
+
+ /* =========================
+   ADD PRODUCT
+// ========================= */
+
+// sync function addToBag(name, price, image) {
+
+//    let size = prompt("Enter Size: S, M, L, XL, XXL");
+
+//     if (!size) {
+// //         size = "M";
+//     }
+
+//     const product = {
+
+//         name: name,
+//         price: price,
+//         image: image,
+//         quantity: 1,
+//         size: size
+//     };
+
+//     try {
+
+//         const response = await fetch(API_URL, {
+
+//             method: "POST",
+
+//             headers: {
+//                 "Content-Type": "application/json"
+//             },
+
+//             body: JSON.stringify(product)
+//         });
+
+//         if (response.ok) {
+
+//             alert("Product Added To Cart");
+
+//         } else {
+
+//             alert("Failed To Add Product");
+//         }
+
+//     } catch (error) {
+
+//         alert("Backend Not Running");
+//     }
+// }
+
+
+
+ /* =========================
+  GENERATE BILL
+ ========================= */
+ async function generateBill() {
+
+   try {
+
+        const response =
+             await fetch(API_URL);
+
+         const cart =
+             await response.json();
+
+         if (cart.length === 0) {
+
+             alert("Cart Is Empty");
+
+             return;
+         }
+
+         let bill =
+             "========= SHOP BILL =========\n\n";
+
+         let total = 0;
+
+         cart.forEach((item) => {
+
+             bill +=
+             "Product : " + item.name + "\n" +
+             "Price   : ₹" + item.price + "\n" +
+             "Size    : " + item.size + "\n" +
+             "Qty     : " + item.quantity + "\n\n";
+
+             total += item.price * item.quantity;
+         });
+
+         bill +=
+         "=============================\n";
+
+         bill +=
+         "TOTAL : ₹" + total;
+
+         alert(bill);
+
+     } catch (error) {
+
+         alert("Backend Not Running");
+     }
+ }
+
+
+
+ 
+
+window.onload = async () => {
+
+    await fetch(API_URL, {
+        method: "DELETE"
+    });
+};
+
+
+
+ /* =========================
+  GENERATE BILL
+ ========================= */
+
+
+ // Clear Cart
+app.delete("/cart", (req, res) => {
+
+    cart = [];
+
+    res.json({
+        message: "Cart Cleared"
+    });
+});
+
+
+
+  async function generateBill() {
+
+   try {
+
+         const response =
+             await fetch(API_URL);
+
+         const cart =
+              await response.json();
+
+          if (cart.length === 0) {
+
+              alert("Cart Is Empty");
+
+              return;
+          }
+
+          let bill =
+              "========= SHOP BILL =========\n\n";
+
+          let total = 0;
+
+          cart.forEach((item) => {
+
+              bill +=
+              "Product : " + item.name + "\n" +
+              "Price   : ₹" + item.price + "\n" +
+              "Size    : " + item.size + "\n" +
+              "Qty     : " + item.quantity + "\n\n";
+
+              total += item.price * item.quantity;
+          });
+
+          bill +=
+          "=============================\n";
+
+          bill +=
+          "TOTAL : ₹" + total;
+
+          alert(bill);
+
+      } catch (error) {
+
+          alert("Backend Not Running");
+      }
+  }
+
+
+/* =========================
+   CLEAR PREVIOUS BILL
+========================= */
+
+async function clearBill() {
+
+
+    async function clearBill() {
+
+    await fetch(API_URL, {
+        method: "DELETE"
+    });
+
+    alert("Cart Cleared");
+}
+
+
+    try {
+
+        await fetch(
+
+            "http://localhost:8081/cart/clear",
+
+            {
+
+                method: "DELETE"
+            }
+        );
+
+        alert("Previous Bill Cleared");
+
+        displayCart();
+
+    } catch (error) {
+
+        console.log(error);
+
+        alert("Backend Not Running");
+    }
+}
+
+
+
+

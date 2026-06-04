@@ -1,0 +1,1729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Contact Page</title>
+
+    <style>
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+     background: #f5f5f5;
+}
+
+.nav{
+    width: 100%;
+    height: 90px;
+    background: #dcecf1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* 
+.hero{
+    margin-top: 60px;
+} */
+
+
+.log  h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    margin-right: 800px;
+    margin-bottom:10px ;
+
+   
+  
+}
+.log a {
+    text-decoration: none;
+    color: black; 
+}
+
+.nav ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    list-style: none;
+    margin-right: 100px;
+    margin-top: 15px;
+     margin-top: 0;
+    margin-right: 20px;
+   
+}
+
+.nav ul li {
+    margin: 0 15px;
+    
+}
+.nav ul li a:hover{
+  color:rgb(38, 197, 144) ;
+    border-top-style: 5px;
+}
+
+.bag img {
+    width: 30px;
+    height: 30px;
+}
+
+.nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}  
+
+.bgimage {
+    margin-top: 90px;
+}
+.bgimage img{
+    width: 100%;
+    height: 400px;
+    display: block;
+  
+}
+
+
+.products-container{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 120px;
+  
+}
+
+.card{
+   
+   margin-top: 80px;
+    width: 250px;
+    height: 300px;
+    border: 2px solid rgb(188, 184, 184);
+    padding: 10px;
+    margin-left: 50px;
+   border-radius: 20px;
+   
+}
+
+.stars img{
+    width: 70px;
+    height: 60px;
+  position: absolute;
+  margin-bottom: 50px;
+  
+   
+}
+.cart img{
+
+  width: 30px;
+  height: 30px;
+  
+  padding: 7px 7px;
+  border: 2px solid rgb(173, 167, 167);
+  border-radius: 10px;
+  background-color: rgb(208, 242, 225);
+  cursor: pointer;
+  position: absolute;
+  margin-left: 190px;
+  margin-top: 28px;
+}
+.cart img:hover{
+    background-color: rgb(35, 146, 90) ;
+}
+.price {
+  
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: 40px;
+    color: rgb(44, 120, 44);
+   
+}
+.im img{
+    width: 230px;
+    height: 180px;
+}
+.brand{
+    margin-top: 1px;
+    color: rgb(86, 85, 85);
+}
+.title{
+    font-weight: bold;
+} 
+
+
+
+
+
+.products-container2{
+    display: flex;
+    flex-wrap: wrap;
+    /* margin-left: 120px; */
+}
+
+.card{
+   
+   margin-top: 80px;
+    width: 250px;
+    height: 300px;
+    border: 2px solid rgb(188, 184, 184);
+    padding: 10px;
+    margin-left: 50px;
+   border-radius: 20px;
+   
+}
+
+.stars img{
+    width: 70px;
+    height: 60px;
+  position: absolute;
+  margin-bottom: 70px;
+  
+   
+}
+.cart img{
+
+  width: 30px;
+  height: 30px;
+  
+  padding: 7px 7px;
+  border: 2px solid rgb(173, 167, 167);
+  border-radius: 10px;
+  background-color: rgb(208, 242, 225);
+  cursor: pointer;
+  position: absolute;
+  margin-left: 190px;
+  margin-top: 45px;
+}
+.cart img:hover{
+    background-color: rgb(35, 146, 90) ;
+}
+.price {
+  
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: 50px;
+    color: rgb(44, 120, 44);
+   
+}
+.im img{
+    width: 230px;
+    height: 150px;
+}
+.brand{
+    margin-top: 10px;
+    color: rgb(86, 85, 85);
+}
+.title{
+    font-weight: bold;
+} 
+
+
+
+
+.products-container3{
+    display: flex;
+    flex-wrap: wrap;
+   
+}
+
+.card{
+   
+   margin-top: 80px;
+    width: 250px;
+    height: 300px;
+    border: 2px solid rgb(188, 184, 184);
+    padding: 10px;
+    margin-left: 50px;
+   border-radius: 20px;
+   
+}
+
+.stars img{
+    width: 70px;
+    height: 60px;
+  position: absolute;
+  margin-bottom: 70px;
+  
+   
+}
+.cart img{
+
+  width: 30px;
+  height: 30px;
+  
+  padding: 7px 7px;
+  border: 2px solid rgb(173, 167, 167);
+  border-radius: 10px;
+  background-color: rgb(208, 242, 225);
+  cursor: pointer;
+  position: absolute;
+  margin-left: 190px;
+  margin-top: 45px;
+}
+.cart img:hover{
+    background-color: rgb(35, 146, 90) ;
+}
+.price {
+  
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: 50px;
+    color: rgb(44, 120, 44);
+   
+}
+.im img{
+    width: 230px;
+    height: 150px;
+}
+.brand{
+    margin-top: 10px;
+    color: rgb(86, 85, 85);
+}
+.title{
+    font-weight: bold;
+} 
+
+
+
+
+
+.products-container4{
+    display: flex;
+    flex-wrap: wrap;
+   
+}
+
+.card{
+   
+   margin-top: 80px;
+    width: 250px;
+    height: 300px;
+    border: 2px solid rgb(188, 184, 184);
+    padding: 10px;
+    margin-left: 50px;
+   border-radius: 20px;
+   
+}
+
+.stars img{
+    width: 70px;
+    height: 60px;
+  position: absolute;
+  margin-bottom: 50px;
+  
+   
+}
+.cart img{
+
+  width: 30px;
+  height: 30px;
+  
+  padding: 7px 7px;
+  border: 2px solid rgb(173, 167, 167);
+  border-radius: 10px;
+  background-color: rgb(208, 242, 225);
+  cursor: pointer;
+  position: absolute;
+  margin-left: 190px;
+  margin-top: 28px;
+}
+.cart img:hover{
+    background-color: rgb(35, 146, 90) ;
+}
+.price {
+  
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: 40px;
+    color: rgb(44, 120, 44);
+   
+}
+.im img{
+    width: 230px;
+    height: 180px;
+}
+.brand{
+    margin-top: 10px;
+    color: rgb(86, 85, 85);
+}
+.title{
+    font-weight: bold;
+} 
+
+
+
+
+
+.products-container5{
+    display: flex;
+    flex-wrap: wrap;
+   
+}
+
+.card{
+   
+   margin-top: 80px;
+    width: 250px;
+    height: 300px;
+    border: 2px solid rgb(188, 184, 184);
+    padding: 10px;
+    margin-left: 50px;
+   border-radius: 20px;
+   
+}
+
+.stars img{
+    width: 70px;
+    height: 60px;
+  position: absolute;
+  margin-bottom: 70px;
+  
+   
+}
+.cart img{
+
+  width: 30px;
+  height: 30px;
+  
+  padding: 7px 7px;
+  border: 2px solid rgb(173, 167, 167);
+  border-radius: 10px;
+  background-color: rgb(208, 242, 225);
+  cursor: pointer;
+  position: absolute;
+  margin-left: 190px;
+  margin-top: 45px;
+}
+.cart img:hover{
+    background-color: rgb(35, 146, 90) ;
+}
+.price {
+  
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: 50px;
+    color: rgb(44, 120, 44);
+   
+}
+.im img{
+    width: 230px;
+    height: 150px;
+}
+.brand{
+    margin-top: 10px;
+    color: rgb(86, 85, 85);
+}
+.title{
+    font-weight: bold;
+} 
+
+
+
+
+
+.products-container6{
+    display: flex;
+    flex-wrap: wrap;
+   
+}
+
+.card{
+   
+   margin-top: 80px;
+    width: 250px;
+    height: 300px;
+    border: 2px solid rgb(188, 184, 184);
+    padding: 10px;
+    margin-left: 50px;
+   border-radius: 20px;
+   
+}
+
+.stars img{
+    width: 70px;
+    height: 60px;
+  position: absolute;
+  margin-bottom: 70px;
+  
+   
+}
+.cart img{
+
+  width: 30px;
+  height: 30px;
+  
+  padding: 7px 7px;
+  border: 2px solid rgb(173, 167, 167);
+  border-radius: 10px;
+  background-color: rgb(208, 242, 225);
+  cursor: pointer;
+  position: absolute;
+  margin-left: 190px;
+  margin-top: 45px;
+}
+.cart img:hover{
+    background-color: rgb(35, 146, 90) ;
+}
+.price {
+  
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: 50px;
+    color: rgb(44, 120, 44);
+   
+}
+.im img{
+    width: 230px;
+    height: 150px;
+}
+.brand{
+    margin-top: 10px;
+    color: rgb(86, 85, 85);
+}
+.title{
+    font-weight: bold;
+} 
+
+
+
+
+
+.products-container7{
+    display: flex;
+    flex-wrap: wrap;
+   
+}
+
+.card{
+   
+   margin-top: 80px;
+    width: 250px;
+    height: 300px;
+    border: 2px solid rgb(188, 184, 184);
+    padding: 10px;
+    margin-left: 50px;
+   border-radius: 20px;
+   
+}
+
+.stars img{
+    width: 70px;
+    height: 60px;
+  position: absolute;
+  margin-bottom: 70px;
+  
+   
+}
+.cart img{
+
+  width: 30px;
+  height: 30px;
+  
+  padding: 7px 7px;
+  border: 2px solid rgb(173, 167, 167);
+  border-radius: 10px;
+  background-color: rgb(208, 242, 225);
+  cursor: pointer;
+  position: absolute;
+  margin-left: 190px;
+  margin-top: 45px;
+}
+.cart img:hover{
+    background-color: rgb(35, 146, 90) ;
+}
+.price {
+  
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: 50px;
+    color: rgb(44, 120, 44);
+   
+}
+.im img{
+    width: 230px;
+    height: 150px;
+}
+.brand{
+    margin-top: 10px;
+    color: rgb(86, 85, 85);
+}
+.title{
+    font-weight: bold;
+} 
+
+
+
+
+
+.products-container8{
+    display: flex;
+    flex-wrap: wrap;
+     
+   
+}
+
+.card{
+   
+   margin-top: 80px;
+    width: 250px;
+    height: 350px;
+    border: 2px solid rgb(188, 184, 184);
+    padding: 10px;
+    margin-left: 50px;
+   border-radius: 20px;
+    
+   
+}
+
+.card:hover{
+     transform:translateY(-10px);
+}
+
+.stars img{
+    width: 70px;
+    height: 60px;
+  position: absolute;
+  margin-bottom: 50px;
+  
+   
+}
+.cart img{
+
+  width: 30px;
+  height: 30px;
+  
+  padding: 7px 7px;
+  border: 2px solid rgb(173, 167, 167);
+  border-radius: 10px;
+  background-color: rgb(208, 242, 225);
+  cursor: pointer;
+  position: absolute;
+  margin-left: 190px;
+  margin-top: 28px;
+}
+.cart img:hover{
+    background-color: rgb(35, 146, 90) ;
+}
+.price {
+  
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: 40px;
+    color: rgb(44, 120, 44);
+   
+}
+.im img{
+    width: 230px;
+    height: 200px;
+}
+.brand{
+    margin-top: 1px;
+    color: rgb(86, 85, 85);
+}
+.title{
+    font-weight: bold;
+} 
+
+
+
+
+        
+    </style>
+</head>
+<body>
+
+<div class="nav">
+    <ul>
+        <li class="log"> <a href=""> <h1>SHOP CART</h1></a> </li>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="Shop.html">Shop</a></li>
+        <li><a href="Blog.html">Blog</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <li class="bag">
+            <a href="Cart.html"><img src="shopping-bag.png" alt="bag"></a>
+        </li>
+        
+    </ul>
+</div>
+
+
+    <div class="bgimage">
+        <img src="./shp2.jpg" alt="">
+        
+
+
+    </div>
+   
+
+
+
+
+
+
+<div class="products-container">
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root/20240911/x1K4/66e173de1d763220fadcdf9f/-473Wx593H-700407457-purple-MODEL.jpg" alt="">  </div>
+        <div class="brand">Addias</div>
+        <div class="title">Men Geometric Suit Sets</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+           
+
+        <div class="bottom">
+
+            <div class="price">₹1300</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Geometric Suit Sets',
+            1300,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root/20240911/x1K4/66e173de1d763220fadcdf9f/-473Wx593H-700407457-purple-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+</div>
+</div>
+  
+    </div>
+    
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260327/nKA1/69c5a6515bc52e77e009aaf0/-473Wx593H-703228313-black-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias</div>
+        <div class="title">Men Striped Regular Fit Shirt with Cuffed Sleeves</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+      
+        
+        <div class="bottom">
+
+            <div class="price">₹800</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Striped Regular Fit Shirt with Cuffed Sleeves',
+            1000,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260327/nKA1/69c5a6515bc52e77e009aaf0/-473Wx593H-703228313-black-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+  </div>
+  </div>
+
+   
+    
+</div>
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root/20240912/S2Uf/66e2c4b31d763220fae1385d/-473Wx593H-700414214-blue-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Men Geometric Print 2-Piece Suit Set</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+            
+        
+        <div class="bottom">
+
+            <div class="price">₹1100</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Geometric Print 2-Piece Suit Set ',
+            1100,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root/20240912/S2Uf/66e2c4b31d763220fae1385d/-473Wx593H-700414214-blue-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+  
+    </div>
+    </div>
+    
+</div>
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20251110/BccD/6911e244a470c5082f81ebd0/-473Wx593H-702480605-navy-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Men Striped Regular Fit T-Shirt</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+        
+        
+        <div class="bottom">
+
+            <div class="price">₹400</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Striped Regular Fit T-Shirt',
+            400,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20251110/BccD/6911e244a470c5082f81ebd0/-473Wx593H-702480605-navy-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+    </div>
+    </div>
+    </div>
+ 
+
+
+
+
+<div class="products-container2">
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260319/tP50/69bb04a45bc52e77e0ecaee1/-473Wx593H-703179938-wine-MODEL.jpg" alt="">  </div>
+        <div class="brand">Addias</div>
+        <div class="title">Women Round-Neck Fit & Flare Dress</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+           
+
+        <div class="bottom">
+
+            <div class="price">₹800</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Women Round-Neck Fit & Flare Dress',
+            800,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260319/tP50/69bb04a45bc52e77e0ecaee1/-473Wx593H-703179938-wine-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+</div>
+</div>
+  
+    </div>
+    
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root/20240517/EbXf/66474e6416fd2c6e6a10237a/-473Wx593H-466961344-blue-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias</div>
+        <div class="title">Women Round-Neck Fit Flare Dress</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+      
+        
+        <div class="bottom">
+
+            <div class="price">₹900</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Women Round-Neck Fit Flare Dress',
+            900,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root/20240517/EbXf/66474e6416fd2c6e6a10237a/-473Wx593H-466961344-blue-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+  </div>
+  </div>
+
+   
+    
+</div>
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260509/4lSV/69ff5950fcb5bb61d2b1ff7b/-473Wx593H-700587944-green-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Woman Fit and Flare Dress</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+            
+        
+        <div class="bottom">
+
+            <div class="price">₹1000</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Woman Fit and Flare Dress',
+            1000,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260509/4lSV/69ff5950fcb5bb61d2b1ff7b/-473Wx593H-700587944-green-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+  
+    </div>
+    </div>
+    
+</div>
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets.sheinindia.in/medias/shein_sys_master/root1/20260429/E3J6/69f192cc14d0c21719a74cd7/-473Wx593H-443394948-green-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Shein Batwing Sleeve Tie-Up Detail Paisley Print Top</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+        
+        
+        <div class="bottom">
+
+            <div class="price">₹400</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Shein Batwing Sleeve Tie-Up Detail Paisley Print Top',
+            400,
+            'https://assets.sheinindia.in/medias/shein_sys_master/root1/20260429/E3J6/69f192cc14d0c21719a74cd7/-473Wx593H-443394948-green-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+    </div>
+    </div>
+    </div>
+ 
+
+
+
+    
+<div class="products-container3">
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260506/Sazk/69fb33f0fcb5bb61d2a4b4e6/-473Wx593H-703413664-pink-MODEL.jpg" alt="">  </div>
+        <div class="brand">Addias</div>
+        <div class="title">Women Striped Regular Fit Shirt</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+           
+
+        <div class="bottom">
+
+            <div class="price">₹500</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Women Striped Regular Fit Shirt',
+            500,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260506/Sazk/69fb33f0fcb5bb61d2a4b4e6/-473Wx593H-703413664-pink-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+</div>
+</div>
+  
+    </div>
+    
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20251117/aKJd/691b1a2ba470c5082f9a4681/-473Wx593H-702511595-blue-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias</div>
+        <div class="title">Women Striped Regular Fit Shirt</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+      
+        
+        <div class="bottom">
+
+            <div class="price">₹600</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Women Striped Regular Fit Shirt',
+            600,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20251117/aKJd/691b1a2ba470c5082f9a4681/-473Wx593H-702511595-blue-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+  </div>
+  </div>
+
+   
+    
+</div>
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260206/FBaQ/6984f5e0cbfa0d5608c5951b/-473Wx593H-702863327-white-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Women Striped Regular Fit Shirt</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+            
+        
+        <div class="bottom">
+
+            <div class="price">₹700</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Women Striped Regular Fit Shirt',
+            700,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260206/l894/6984f5e6cbfa0d5608c595bb/-473Wx593H-702863327-white-MODEL5.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+  
+    </div>
+    </div>
+    
+</div>
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260220/OeNp/699848677ef0c7385c189ae9/-473Wx593H-702997849-black-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Women Regular Fit Stripes Shirt</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+        
+        
+        <div class="bottom">
+
+            <div class="price">₹500</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Women Regular Fit Stripes Shirt',
+            500,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260220/OeNp/699848677ef0c7385c189ae9/-473Wx593H-702997849-black-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+    </div>
+    </div>
+    </div>
+ 
+   
+
+
+    
+<div class="products-container4">
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20251217/9Fx1/69420e7f720fb821d3934ed4/-473Wx593H-702629367-multi-MODEL.jpg" alt="">  </div>
+        <div class="brand">Addias</div>
+        <div class="title">Women Floral Print Regular Fit Shirt</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+           
+
+        <div class="bottom">
+
+            <div class="price">₹600</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Women Floral Print Regular Fit Shirt',
+            600,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20251217/9Fx1/69420e7f720fb821d3934ed4/-473Wx593H-702629367-multi-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+</div>
+</div>
+  
+    </div>
+    
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260127/M2IQ/697887f87ef0c7385c92f173/-473Wx593H-702810401-black-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias</div>
+        <div class="title">Women Printed 2-Piece Co-Ord Set</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+      
+        
+        <div class="bottom">
+
+            <div class="price">₹1200</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Women Printed 2-Piece Co-Ord Set',
+            1200,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260127/M2IQ/697887f87ef0c7385c92f173/-473Wx593H-702810401-black-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+  </div>
+  </div>
+
+   
+    
+</div>
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260127/AIjg/69787cfc7ef0c7385c917b1a/-473Wx593H-702810401-green-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Women Floral Print 2-Piece Co-Ord Set</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+            
+        
+        <div class="bottom">
+
+            <div class="price">₹1100</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Women Floral Print 2-Piece Co-Ord Set',
+            1100,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260127/AIjg/69787cfc7ef0c7385c917b1a/-473Wx593H-702810401-green-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+  
+    </div>
+    </div>
+    
+</div>
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260330/ru70/69ca63205bc52e77e01397d5/-473Wx593H-703243303-white-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Women One-Shoulder Kaftan Dress</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+        
+        
+        <div class="bottom">
+
+            <div class="price">₹2000</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Women One-Shoulder Kaftan Dress',
+            2000,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260330/ru70/69ca63205bc52e77e01397d5/-473Wx593H-703243303-white-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+    </div>
+    </div>
+    </div>
+ 
+     
+
+    
+<div class="products-container5">
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260430/UzZO/69f392dbfcb5bb61d2956f2b/-473Wx593H-703397444-brown-MODEL.jpg" alt="">  </div>
+        <div class="brand">Addias</div>
+        <div class="title">Men Relaxed Fit Elasticated Drawstring Waist Pants</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+           
+
+        <div class="bottom">
+
+            <div class="price">₹800</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Relaxed Fit Elasticated Drawstring Waist Pants',
+            800,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260430/UzZO/69f392dbfcb5bb61d2956f2b/-473Wx593H-703397444-brown-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+</div>
+</div>
+  
+    </div>
+    
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root/20241007/GPsb/6703ae7f260f9c41e85e8ca0/-473Wx593H-700293573-beige-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias</div>
+        <div class="title">Men Oversized T-Shirt & Pants Co-Ords</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+      
+        
+        <div class="bottom">
+
+            <div class="price">₹1100</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Oversized T-Shirt & Pants Co-Ords',
+            1100,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root/20241007/GPsb/6703ae7f260f9c41e85e8ca0/-473Wx593H-700293573-beige-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+  </div>
+  </div>
+
+   
+    
+</div>
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root/20240422/hFg0/662667a105ac7d77bb1ce8f5/bullmer_beige_men_regular_fit_2-piece_set.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Men Regular Fit 2-Piece Set</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+            
+        
+        <div class="bottom">
+
+            <div class="price">₹1000</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Regular Fit 2-Piece Set',
+            1000,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root/20240422/hFg0/662667a105ac7d77bb1ce8f5/bullmer_beige_men_regular_fit_2-piece_set.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+  
+    </div>
+    </div>
+    
+</div>
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260509/flQu/69ff565014d0c21719cbc4f1/-473Wx593H-700405733-beige-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Men Track Pants with Drawstring Waist</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+        
+        
+        <div class="bottom">
+
+            <div class="price">₹700</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Track Pants with Drawstring Waist',
+            700,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260509/flQu/69ff565014d0c21719cbc4f1/-473Wx593H-700405733-beige-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+    </div>
+    </div>
+    </div>
+ 
+
+
+    
+<div class="products-container6">
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root/20240624/kuKI/66794a161d763220fa0d100f/-473Wx593H-466876717-black-MODEL.jpg" alt="">  </div>
+        <div class="brand">Addias</div>
+        <div class="title">Men Brand Print Open-Toe Slides</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+           
+
+        <div class="bottom">
+
+            <div class="price">₹1300</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Brand Print Open-Toe Slides',
+            1300,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root/20240624/kuKI/66794a161d763220fa0d100f/-473Wx593H-466876717-black-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+</div>
+</div>
+  
+    </div>
+    
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260509/3hHi/69ff6747fcb5bb61d2b3cef5/-473Wx593H-702017730-green-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias</div>
+        <div class="title">Thong-Style Flip-Flops with Synthetic Upper</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+      
+        
+        <div class="bottom">
+
+            <div class="price">₹2000</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Thong-Style Flip-Flops with Synthetic Upper',
+            2000,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260509/3hHi/69ff6747fcb5bb61d2b3cef5/-473Wx593H-702017730-green-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+  </div>
+  </div>
+
+   
+    
+</div>
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root/20250521/TX2w/682db23c55340d4b4f4a3d35/-473Wx593H-469745989-black-MODEL4.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Cool Cat 2.0 Lightweight Swimming Slides</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+            
+        
+        <div class="bottom">
+
+            <div class="price">₹2200</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Cool Cat 2.0 Lightweight Swimming Slides',
+            2200,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root/20250521/TX2w/682db23c55340d4b4f4a3d35/-473Wx593H-469745989-black-MODEL4.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+  
+    </div>
+    </div>
+    
+</div>
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260213/n8iW/698f1f307ef0c7385cec356b/-473Wx593H-702086980-grey-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Men Slip-On Clogs with Padded Ridges</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+        
+        
+        <div class="bottom">
+
+            <div class="price">₹900</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Slip-On Clogs with Padded Ridges',
+            900,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260213/n8iW/698f1f307ef0c7385cec356b/-473Wx593H-702086980-grey-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+    </div>
+    </div>
+    </div>
+ 
+
+
+    
+<div class="products-container7">
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20250919/AJIS/68cd62f98bfb9009ac1c57dc/-473Wx593H-702284887-olive-MODEL.jpg" alt="">  </div>
+        <div class="brand">Addias</div>
+        <div class="title">Men Striped Regular Fit Tracksuit</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+           
+
+        <div class="bottom">
+
+            <div class="price">₹1000</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Striped Regular Fit Tracksuit',
+            1000,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20250919/AJIS/68cd62f98bfb9009ac1c57dc/-473Wx593H-702284887-olive-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+</div>
+</div>
+  
+    </div>
+    
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20250919/1AZV/68cd63203d468c61ab0caaa6/-473Wx593H-702284892-grey-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias</div>
+        <div class="title">Men Colourblock Regular Fit Tracksuit</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+      
+        
+        <div class="bottom">
+
+            <div class="price">₹1100</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Colourblock Regular Fit Tracksuit',
+            1100,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20250919/1AZV/68cd63203d468c61ab0caaa6/-473Wx593H-702284892-grey-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+  </div>
+  </div>
+
+   
+    
+</div>
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root/20240306/VNZ2/65e7791f16fd2c6e6a3e1a29/-473Wx593H-467137967-black-MODEL4.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Men Checked Oversized Fit Shirt with Patch Pocket</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+            
+        
+        <div class="bottom">
+
+            <div class="price">₹900</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Checked Oversized Fit Shirt with Patch Pocket',
+            900,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root/20240306/VNZ2/65e7791f16fd2c6e6a3e1a29/-473Wx593H-467137967-black-MODEL4.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+  
+    </div>
+    </div>
+    
+</div>
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20251222/GNG3/69493a04720fb821d3a2a6f0/-473Wx593H-702650094-navy-MODEL2.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Men Spread-Collar Regular Fit Shirt</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+        
+        
+        <div class="bottom">
+
+            <div class="price">₹800</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Spread-Collar Regular Fit Shirt',
+            800,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20251222/GNG3/69493a04720fb821d3a2a6f0/-473Wx593H-702650094-navy-MODEL2.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+    </div>
+    </div>
+    </div>
+ 
+
+
+    
+<div class="products-container8">
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260506/bGBz/69fb174d14d0c21719bc6104/-473Wx593H-701314380-blue-MODEL.jpg" alt="">  </div>
+        <div class="brand">Addias</div>
+        <div class="title">Men Sports Shoes with Lace Fastening</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+           
+
+        <div class="bottom">
+
+            <div class="price">₹3000</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Sports Shoes with Lace Fastening',
+            3000,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260506/bGBz/69fb174d14d0c21719bc6104/-473Wx593H-701314380-blue-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+</div>
+</div>
+  
+    </div>
+    
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260506/2Z54/69fb12dbfcb5bb61d2a1fe0f/-473Wx593H-702426904-blue-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias</div>
+        <div class="title">Men Flat Sneakers</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+      
+        
+        <div class="bottom">
+
+            <div class="price">₹2500</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Flat Sneakers',
+            2500,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20260506/2Z54/69fb12dbfcb5bb61d2a1fe0f/-473Wx593H-702426904-blue-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+  </div>
+  </div>
+
+   
+    
+</div>
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root/20231027/BNBa/653bce54ddf77915195eb021/-473Wx593H-469551545-black-MODEL2.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Men Revolution 7 Lace-Up Running Shoes</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+            
+        
+        <div class="bottom">
+
+            <div class="price">₹2900</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Men Revolution 7 Lace-Up Running Shoes',
+            2900,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root/20231027/BNBa/653bce54ddf77915195eb021/-473Wx593H-469551545-black-MODEL2.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+  
+    </div>
+    </div>
+    
+</div>
+
+
+
+<div class="product">
+
+    <div class="card">
+        <div class="im"><img src="https://assets-jiocdn.ajio.com/medias/sys_master/root1/20250925/0pLO/68d523038bfb9009ac337531/-473Wx593H-702311016-white-MODEL.jpg" alt=""></div>
+        <div class="brand">Addias </div>
+        <div class="title">Casual Shoes with PU Upper</div>
+        <div class="stars"><img src="./stars.png" alt=""></div>
+        
+        
+        <div class="bottom">
+
+            <div class="price">₹3200</div>
+
+            <div class="cart"
+            onclick="addToBag(
+            'Casual Shoes with PU Upper',
+            3200,
+            'https://assets-jiocdn.ajio.com/medias/sys_master/root1/20250925/0pLO/68d523038bfb9009ac337531/-473Wx593H-702311016-white-MODEL.jpg'
+            )">
+
+                <img src="./grocery-store.png" alt="">
+
+            </div>
+
+
+    </div>
+    </div>
+    </div>
+ 
+
+
+ <script src="script.js"></script>
+
+
+
+    </body>
+</html>

@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Cart Page</title>
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        
+
+
+
+        
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+     background: #f5f5f5;
+}
+
+.nav{
+    width: 100%;
+    height: 90px;
+    background: #dcecf1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* 
+.hero{
+    margin-top: 60px;
+} */
+
+
+.log  h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    margin-right: 800px;
+    margin-bottom:10px ;
+
+   
+  
+}
+.log a {
+    text-decoration: none;
+    color: black; 
+}
+
+.nav ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    list-style: none;
+    margin-right: 100px;
+    margin-top: 15px;
+     margin-top: 0;
+    margin-right: 20px;
+   
+}
+
+.nav ul li {
+    margin: 0 15px;
+    
+}
+.nav ul li a:hover{
+  color:rgb(38, 197, 144) ;
+    border-top-style: 5px;
+}
+
+.bag img {
+    width: 30px;
+    height: 30px;
+}
+
+.nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}  
+
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: #f5f5f5;
+            padding: 30px;
+        }
+
+        h1{
+            text-align: center;
+            margin-bottom: 30px;
+            margin-top: 100px;
+        }
+
+        .cart-container{
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .cart-item{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .product{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .product img{
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .product-info h2{
+            margin-bottom: 10px;
+        }
+
+        .price{
+            color: green;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .quantity{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .quantity button{
+            width: 35px;
+            height: 35px;
+            border: none;
+            background: black;
+            color: white;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .remove-btn{
+            background: red;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .cart-total{
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: right;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .cart-total h2{
+            margin-bottom: 15px;
+             margin-right: 650px;
+        }
+    
+        .checkout-btn {
+             
+            background: green;
+            color: rgb(232, 226, 226);
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-right: 520px;
+            text-decoration: none;
+        }
+
+
+
+.clear-btn{
+     
+    background: red;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 5px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    margin-left: 20px;
+
+    transition: 0.3s;
+}
+
+.clear-btn:hover{
+
+    background: darkred;
+
+    transform: scale(1.05);
+}
+
+        .empty-cart{
+            text-align: center;
+            font-size: 22px;
+            margin-top: 50px;
+        }
+
+        @media(max-width:768px){
+
+            .cart-item{
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+
+            .product{
+                flex-direction: column;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+
+
+    
+<div class="nav">
+    <ul>
+        <li class="log"> <a href=""> <h1>SHOP CART</h1></a> </li>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="Shop.html">Shop</a></li>
+        <li><a href="Blog.html">Blog</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <li class="bag">
+            <a href="Cart.html"><img src="shopping-bag.png" alt="bag"></a>
+        </li>
+        
+    </ul>
+</div>
+
+
+
+
+    <h1>
+        <i class="fa-solid fa-cart-shopping"></i>
+        Shopping Cart
+    </h1>
+
+    <div class="cart-container" id="cart-container">
+
+    </div>
+
+    <div class="cart-total">
+        <h2 id="total">Total: ₹0</h2>
+     
+      <a href="./bill generate.html"> <button class="checkout-btn"
+onclick="generateBill()">
+
+    Generate Bill
+
+</button></a> 
+<button class="clear-btn" onclick="clearBill()">
+
+    Clear Bill
+
+</button>
+
+    </div>
+
+<script>
+
+
+/* =========================
+   DISPLAY CART
+========================= */
+
+function displayCart(){
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    let container = document.getElementById("cart-container");
+
+    let totalElement = document.getElementById("total");
+
+    container.innerHTML = "";
+
+    let total = 0;
+
+    if(cart.length === 0){
+
+        container.innerHTML = `
+            <div class="empty-cart">
+                Your Cart Is Empty
+            </div>
+        `;
+
+        totalElement.innerHTML = "Total: ₹0";
+
+        return;
+    }
+
+    cart.forEach((item, index) => {
+
+        total += item.price * item.quantity;
+
+        container.innerHTML += `
+
+        <div class="cart-item">
+
+            <div class="product">
+
+                <img src="${item.image}" alt="">
+
+                <div class="product-info">
+
+                    <h2>${item.name}</h2>
+
+                    <p class="price">
+                        ₹${item.price}
+                    </p>
+
+                    <!-- SIZE -->
+
+                    <p>
+                        Size:
+                    </p>
+
+                    <select onchange="changeSize(${index}, this.value)">
+
+                        <option value="S"
+                        ${item.size === "S" ? "selected" : ""}>
+                        S
+                        </option>
+
+                        <option value="M"
+                        ${item.size === "M" ? "selected" : ""}>
+                        M
+                        </option>
+
+                        <option value="L"
+                        ${item.size === "L" ? "selected" : ""}>
+                        L
+                        </option>
+
+                        <option value="XL"
+                        ${item.size === "XL" ? "selected" : ""}>
+                        XL
+                        </option>
+
+                        <option value="XXL"
+                        ${item.size === "XXL" ? "selected" : ""}>
+                        XXL
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="quantity">
+
+                <button onclick="decreaseQuantity(${index})">
+                    -
+                </button>
+
+                <h3>${item.quantity}</h3>
+
+                <button onclick="increaseQuantity(${index})">
+                    +
+                </button>
+
+            </div>
+
+            <button class="remove-btn"
+            onclick="removeItem(${index})">
+
+                Remove
+
+            </button>
+
+        </div>
+
+        `;
+    });
+
+    totalElement.innerHTML = `Total: ₹${total}`;
+}
+
+
+/* =========================
+   CHANGE SIZE
+========================= */
+
+function changeSize(index, newSize){
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart[index].size = newSize;
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    displayCart();
+}
+
+
+/* =========================
+   INCREASE QUANTITY
+========================= */
+
+function increaseQuantity(index){
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart[index].quantity++;
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    displayCart();
+}
+
+
+/* =========================
+   DECREASE QUANTITY
+========================= */
+
+function decreaseQuantity(index){
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    if(cart[index].quantity > 1){
+
+        cart[index].quantity--;
+
+    } else {
+
+        cart.splice(index, 1);
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    displayCart();
+}
+
+
+/* =========================
+   REMOVE ITEM
+========================= */
+
+function removeItem(index){
+
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    cart.splice(index, 1);
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    displayCart();
+}
+
+
+
+
+/* =========================
+   LOAD CART
+========================= */
+
+displayCart();
+
+</script>
+
+
+
+ <script src="script.js"></script>
+
+</body>
+</html>
